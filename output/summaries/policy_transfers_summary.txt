@@ -1,0 +1,66 @@
+Levels figure: sigma=subs, growth=explosive; consumption per worker in units of the year-0 low-skilled wage: median [2.5%, 97.5%]
+start = year 0, no policy; payouts = year 25, transfer 0.5% of rich GNI; poor / rich population 1.43
+
+   H_S  start          4.764  [4.701 4.887]
+   H_S  none           4.924  [2.652 7.201]
+   H_S  universal      5.615  [ 3.136 15.554]
+   H_S  target_L       4.924  [2.652 7.201]
+   H_S  target_S      16.638  [  5.847 420.066]
+   H_C  start          4.724  [4.407 4.761]
+   H_C  none           5.193  [4.758 6.846]
+   H_C  universal      5.761  [ 4.962 16.116]
+   H_C  target_L       5.193  [4.758 6.846]
+   H_C  target_S       5.193  [4.758 6.846]
+   H_L  start          1.000  [1. 1.]
+   H_L  none           1.080  [1.001 1.464]
+   H_L  universal      1.476  [ 1.083 11.868]
+   H_L  target_L       1.504  [ 1.087 12.895]
+   H_L  target_S       1.080  [1.001 1.464]
+   figure arrows: draw 640
+      H_S wage, year 25 / year 0: 0.623 (percentile 3.2)
+      advanced GNI, year 25 / year 0: 7.52 (percentile 44.7; median 9.78)
+      income gap, year 25: 32.5 (median 41.6)
+      start      H_S   4.795  H_C   4.748  H_L   1.000
+      none       H_S   2.987  H_C   5.531  H_L   1.160
+      universal  H_S   3.232  H_C   5.776  H_L   1.405
+      target_L   H_S   2.987  H_C   5.531  H_L   1.428
+      target_S   H_S  22.306  H_C   5.531  H_L   1.160
+
+Median C_25 / C_0 by transfer size (developing, advanced); share at which the median lines meet; break-even share s* per draw: median [2.5%, 97.5%], share of draws with s* <= 5%
+
+== sigma=comp, growth=modest:  1000 draws solved
+   Broad endowment
+      0%: 1.019, 1.099  0.5%: 1.045, 1.094  1%: 1.073, 1.088  5%: 1.289, 1.044
+      lines meet at 1.23%
+      s* (%)     1.113  [0.095 5.773]   s* <= 5%: 0.96
+   AI industry endowment
+      0%: 1.019, 1.099  0.5%: 1.020, 1.099  1%: 1.022, 1.098  5%: 1.037, 1.096
+      lines meet at 19.79%
+      s* (%)    19.607  [11.847 23.988]   s* <= 5%: 0.00
+== sigma=comp, growth=explosive:  1000 draws solved
+   Broad endowment
+      0%: 1.420, 3.679  0.5%: 1.542, 3.661  1%: 1.647, 3.642  5%: 2.380, 3.495
+      lines meet at 10.17%
+      s* (%)     9.943  [ 0.276 15.704]   s* <= 5%: 0.27
+   AI industry endowment
+      0%: 1.420, 3.679  0.5%: 1.470, 3.673  1%: 1.500, 3.668  5%: 1.726, 3.627
+      lines meet at 39.58%
+      s* (%)    32.970  [ 2.92  68.146]   s* <= 5%: 0.03
+== sigma=subs, growth=modest:  998 draws solved
+   Broad endowment
+      0%: 1.008, 1.100  0.5%: 1.036, 1.095  1%: 1.064, 1.089  5%: 1.282, 1.045
+      lines meet at 1.39%
+      s* (%)     1.301  [0.106 6.987]   s* <= 5%: 0.93
+   AI industry endowment
+      0%: 1.008, 1.100  0.5%: 1.011, 1.100  1%: 1.013, 1.100  5%: 1.030, 1.097
+      lines meet at 21.56%
+      s* (%)    21.251  [12.641 24.233]   s* <= 5%: 0.01
+== sigma=subs, growth=explosive:  998 draws solved
+   Broad endowment
+      0%: 1.076, 9.784  0.5%: 1.402, 9.735  1%: 1.643, 9.686  5%: 3.497, 9.295
+      lines meet at 15.24%
+      s* (%)    14.779  [ 1.549 16.772]   s* <= 5%: 0.10
+   AI industry endowment
+      0%: 1.076, 9.784  0.5%: 1.335, 9.748  1%: 1.508, 9.712  5%: 2.812, 9.422
+      lines meet at 20.90%
+      s* (%)    20.727  [16.06  30.504]   s* <= 5%: 0.00

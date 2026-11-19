@@ -1,0 +1,32 @@
+== sigma=comp, growth=modest:  1000/1000 draws solved  (0 with multiple calibration roots)
+   income gap R/P, year 0: median 7.0  [2.5%,97.5%] = [6.9 7.7]
+   income gap R/P, year 25: median 7.5  [2.5%,97.5%] = [ 7.  12.2]
+   share of draws where poor grows less than rich: 1.00
+   share with year-25 wage below year 0, rich  (H_C, H_S, L): [0.   0.41 0.42]
+   share with year-25 wage below year 0, poor  (H_C, H_S, L): [0.   0.73 0.  ]
+   poor/rich AI cost share in H_C bundle at t=0: median 1.09
+   representative draw: mean |percentile - 50| over years and series = 5.4 pts
+== sigma=comp, growth=explosive:  1000/1000 draws solved  (0 with multiple calibration roots)
+   income gap R/P, year 0: median 7.0  [2.5%,97.5%] = [6.9 7.7]
+   income gap R/P, year 25: median 17.6  [2.5%,97.5%] = [  7.1 134.1]
+   share of draws where poor grows less than rich: 0.98
+   share with year-25 wage below year 0, rich  (H_C, H_S, L): [0.   0.51 0.55]
+   share with year-25 wage below year 0, poor  (H_C, H_S, L): [0.   0.65 0.36]
+   poor/rich AI cost share in H_C bundle at t=0: median 1.09
+   representative draw: mean |percentile - 50| over years and series = 7.5 pts
+== sigma=subs, growth=modest:  998/1000 draws solved  (0 with multiple calibration roots)
+   income gap R/P, year 0: median 7.0  [2.5%,97.5%] = [6.9 7.9]
+   income gap R/P, year 25: median 7.6  [2.5%,97.5%] = [ 7.  14.1]
+   share of draws where poor grows less than rich: 0.99
+   share with year-25 wage below year 0, rich  (H_C, H_S, L): [0.   0.18 0.11]
+   share with year-25 wage below year 0, poor  (H_C, H_S, L): [0.   0.19 0.  ]
+   poor/rich AI cost share in H_C bundle at t=0: median 1.62
+   representative draw: mean |percentile - 50| over years and series = 4.1 pts
+== sigma=subs, growth=explosive:  998/1000 draws solved  (0 with multiple calibration roots)
+   income gap R/P, year 0: median 7.0  [2.5%,97.5%] = [6.9 7.9]
+   income gap R/P, year 25: median 58.5  [2.5%,97.5%] = [   7.6 2028.3]
+   share of draws where poor grows less than rich: 1.00
+   share with year-25 wage below year 0, rich  (H_C, H_S, L): [0.   0.1  0.03]
+   share with year-25 wage below year 0, poor  (H_C, H_S, L): [0.  0.3 0. ]
+   poor/rich AI cost share in H_C bundle at t=0: median 1.62
+   representative draw: mean |percentile - 50| over years and series = 5.8 pts

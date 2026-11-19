@@ -1,0 +1,14 @@
+Baseline, no satiation (outcome_income_common)
+Average income (GNI per capita) at year 25 relative to year 0
+== sigma=comp, growth=modest
+   developing: representative draw       2% (x1.02) | median       2% (x1.02) | 95% band [x1.00, x1.18]
+   advanced  : representative draw       7% (x1.07) | median      10% (x1.10) | 95% band [x1.01, x1.79]
+== sigma=comp, growth=explosive
+   developing: representative draw      30% (x1.30) | median      41% (x1.41) | 95% band [x1.03, x5.68]
+   advanced  : representative draw     280% (x3.80) | median     264% (x3.64) | 95% band [x1.15, x41.07]
+== sigma=subs, growth=modest
+   developing: representative draw       1% (x1.01) | median       1% (x1.01) | 95% band [x1.00, x1.08]
+   advanced  : representative draw       7% (x1.07) | median      10% (x1.10) | 95% band [x1.01, x1.89]
+== sigma=subs, growth=explosive
+   developing: representative draw       9% (x1.09) | median       8% (x1.08) | 95% band [x1.00, x1.46]
+   advanced  : representative draw     815% (x9.15) | median     860% (x9.60) | 95% band [x1.18, x282.65]
